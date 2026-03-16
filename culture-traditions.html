@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ժողովրդական ավանդույթներ և տոները - ArtsakhSite</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Արցախի ժողովրդական ավանդույթներ և տոները">
+</head>
+<body>
+
+<header>
+  <h1 class="site-title">ArtsakhSite</h1>
+
+  <!-- Hamburger menu button -->
+  <div class="menu-btn" onclick="toggleMenu()">&#9776;</div>
+
+  <div class="language">
+    <a href="index.html">🇦🇲 Հայ</a>
+    <a href="en/index.html">🇬🇧 EN</a>
+    <a href="ru/index.html">🇷🇺 RU</a>
+  </div>
+
+  <!-- Navigation with id="menu" -->
+  <nav id="menu">
+    <a href="index.html">Գլխավոր</a>
+    <a href="about.html">Մեր մասին</a>
+    <a href="history.html">Պատմություն</a>
+    <a href="church-artsakh.html">Հոգևոր ժառանգություն</a>
+    <a href="dialect-artsakh.html">Բարբառ</a>
+    <a href="monuments-artsakh.html">Հուշակոթողներ</a>
+    <a href="people-artsakh.html">Ժողովուրդ</a>    
+    <a href="culture-traditions.html">Ժողովրդական ավանդույթներ և տոները</a>
+    <a href="blog.html">Նյութ</a>
+  </nav>
+</header>
+
+<section id="traditions">
+  <h2>Ժողովրդական ավանդույթներ և տոները</h2>
+  <p>
+    Արցախի մշակույթը հարուստ է ավանդույթներով և տոներով, որոնք դարեր շարունակ
+    պահպանվել են և փոխանցվել սերունդներին։ Այստեղ ներկայացված են ամենահայտնի
+    տոները և սովորույթները։
+  </p>
+
+  <article>
+    <h3>Վարդավառ</h3>
+    <p>
+      Վարդավառը նշվում է ամռանը և կապված է ջրի հետ։ Մարդիկ միմյանց վրա ջուր են
+      ցողում՝ խորհրդանշելով մաքրություն և նոր կյանք։
+    </p>
+  </article>
+
+  <article>
+    <h3>Տյառնընդառաջ</h3>
+    <p>
+      Տյառնընդառաջը նշվում է փետրվարին։ Երիտասարդները կրակ են վառում և ցատկում
+      դրա վրայով՝ խորհրդանշելով նոր կյանքի սկիզբ։
+    </p>
+  </article>
+
+  <article>
+    <h3>Ժինգյալով հաց</h3>
+    <p>
+      Արցախի խոհանոցային ավանդույթներից ամենահայտնին ժինգյալով հացն է՝ պատրաստված
+      տարբեր կանաչիներով։ Այն համարվում է Արցախի խորհրդանիշներից մեկը։
+    </p>
+  </article>
+</section>
+
+<footer>
+  <p>ArtsakhSite © 2026</p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    const menu = document.getElementById("menu");
+    menu.classList.toggle("open");
+  }
+</script>
+
+</body>
+</html>

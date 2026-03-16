@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Նյութ - ArtsakhSite</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1 class="site-title">ArtsakhSite</h1>
+
+  <!-- Hamburger menu button -->
+  <div class="menu-btn" onclick="toggleMenu()">&#9776;</div>
+
+  <div class="language">
+    <a href="index.html">🇦🇲 Հայ</a>
+    <a href="en/index.html">🇬🇧 EN</a>
+    <a href="ru/index.html">🇷🇺 RU</a>
+  </div>
+
+  <!-- Navigation with id="menu" -->
+  <nav id="menu">
+    <a href="index.html">Գլխավոր</a>
+    <a href="about.html">Մեր մասին</a>
+    <a href="history.html">Պատմություն</a>
+    <a href="church-artsakh.html">Հոգևոր ժառանգություն</a>
+    <a href="dialect-artsakh.html">Բարբառ</a>
+    <a href="monuments-artsakh.html">Հուշակոթողներ</a>
+    <a href="people-artsakh.html">Ժողովուրդ</a>    
+    <a href="culture-traditions.html">Ժողովրդական ավանդույթներ և տոները</a>
+    <a href="blog.html">Նյութ</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h2>Վերջին նյութերը</h2>
+    <p>Այստեղ կհայտնվեն ամենավերջին հոդվածներն ու նյութերը Արցախի մասին։</p>
+  </section>
+</main>
+
+<footer>
+  <p>ArtsakhSite © 2026</p>
+</footer>
+
+<script>
+function toggleMenu(){
+  var menu = document.getElementById("menu");
+  menu.classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
